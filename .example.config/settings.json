@@ -1,0 +1,24 @@
+{
+  "master": {
+    "service_port": 8010,
+    "auto_generate_keys": false
+  },
+  "auth": {
+    "jwt_private_key_path": ".keys/private_key.pem",
+    "jwt_public_key_path": ".keys/public_key.pem",
+    "jwt_algorithm": "RS256",
+    "jwt_expire_hours": 8,
+    "cookie_secure": false,
+    "cookie_httponly": true
+  },
+  "db": {
+    "database_url": "{{env: DB_URL}}",
+    "db_encryption_key_path": ".keys/db_encryption.key"
+  },
+  "tenant": {
+    "id": "{{env: TENANT_ID}}"
+  },
+  "socials": {
+    "google": "{{env: GOOGLE_CLIENT_ID}}"
+  }
+}

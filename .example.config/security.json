@@ -1,0 +1,29 @@
+{
+    "role_permissions": {
+        "user": [],
+        "staff": [],
+        "resource-admin": [
+            "resource:read",
+            "resource:write",
+            "resource:delete"
+        ],
+        "admin": [
+            "user:read"
+        ]
+    },
+    "clients": {
+        "test-service-a": {
+            "client_secret": "super-secret-key-a",
+            "scopes": [
+                "resource:read",
+                "resource:write"
+            ]
+        },
+        "test-service-b": {
+            "client_secret": "super-secret-key-b",
+            "scopes": [
+                "resource:read"
+            ]
+        }
+    }
+}

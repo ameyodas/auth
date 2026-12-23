@@ -1,0 +1,42 @@
+# --- Git & Docker Metadata ---
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# --- Python Bytecode & Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Test & Documentation files (Not needed in production container) ---
+tests/
+doc/
+.github/
+
+# --- Virtual Environments ---
+env/
+venv/
+ENV/
+.venv/
+
+# --- Secrets & Environment Configurations ---
+.env
+*.pem
+.keys/
+.config/
+
+# --- Local Databases & Data Dumps ---
+*.db
+.db/
+
+# --- IDEs & OS Junk ---
+.vscode/
+.idea/
+.DS_Store
